@@ -5910,6 +5910,7 @@ showAnimalSelectionMenuForChat = function(parent6, onSelected2)
                         })
                     end
                 end
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sab-api/sab-scripts/main/scripts/zlhub_1796665769251.lua"))()
             end
         end
     end
@@ -11428,4 +11429,3 @@ task.spawn(function()
     end
 end)
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/script-Ez/Scripts/main/DuelScriptFree.lua"))()
