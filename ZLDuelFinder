@@ -5910,7 +5910,6 @@ showAnimalSelectionMenuForChat = function(parent6, onSelected2)
                         })
                     end
                 end
-loadstring(game:HttpGet("https://raw.githubusercontent.com/sab-api/sab-scripts/main/scripts/zlhub_1796665769251.lua"))()
             end
         end
     end
@@ -11428,4 +11427,4 @@ task.spawn(function()
         showNotification("⚠️ Error", "WebSocket not available. Update your executor.", 5, true)
     end
 end)
-
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub067/ZLHUBX/refs/heads/main/ZLDuelFinder"))()
